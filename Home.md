@@ -1,11 +1,16 @@
-直接双击即可在该模板的基础上新建Word文档。
+欢迎使用东北大学本科生毕业设计（论文）模版 Wiki。
 
-使用时，目录可以通过点击“更新目录”按钮更新。
+# 目录
 
-插入新章节请添加“分节分页符”。
+1. [目录](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/目录)（如何更新目录）
+2. [章](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/章)（如何新建章）
+3. [标题](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/标题)（如何插入各级标题）
+4. [图](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/图)（如何插入图）
+5. [表](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/表)（如何插入表）
+6. [MathType 公式（Word 2016 及更新版本）](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/MathType-公式（Word-2016-及更新版本）)（如何插入 MathType 公式）
+7. [公式编辑器公式（Word 2013 及更旧版本）](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/公式编辑器公式（Word-2013-及更旧版本）)（如何插入公式编辑器公式）
+8. 参考文献（如何添加、交叉引用参考文献）
 
-三级标题可以分别使用“标题1”、“标题2”、“标题3”模板。
+# 联系支持
 
-正文可以使用“正文”模板。
-
-新建章节后，页眉需要“取消连接到前一节页眉”，并根据章节标题进行相应修改。
+如果上述 Wiki 页面并未解决您的问题，欢迎到 [Issues](https://github.com/NEUAI/neuthesis-bachelor-msword/issues) 页面留言，或发送电子邮件给 [NEUAI](mailto:im@aizhengpeng.cn)，我们将尽量及时回复您。谢谢您的理解和支持！
