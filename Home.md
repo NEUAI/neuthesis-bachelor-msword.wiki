@@ -7,9 +7,8 @@
 3. [标题](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/标题)（如何插入各级标题）
 4. [图](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/图)（如何插入图）
 5. [表](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/表)（如何插入表）
-6. [MathType 公式（Word 2016 及更新版本）](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/MathType-公式（Word-2016-及更新版本）)（如何插入 MathType 公式）
-7. [公式编辑器公式（Word 2013 及更旧版本）](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/公式编辑器公式（Word-2013-及更旧版本）)（如何插入公式编辑器公式）
-8. [参考文献](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/参考文献)（如何添加、交叉引用参考文献）
+6. [公式](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/公式)（如何插入公式）
+7. [参考文献](https://github.com/NEUAI/neuthesis-bachelor-msword/wiki/参考文献)（如何添加、交叉引用参考文献）
 
 # 联系支持
 
